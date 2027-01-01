@@ -1,5 +1,9 @@
 [
   {
+    "id": "usun-odc44-stary",
+    "delete_youtube_id": "RZxbipoUoaw"
+  },
+  {
     "id": "odc39-lod-v3",
     "url_mp4": "https://muse.ai/files/1447043028499402/4596016297209025/0aqw79617l57fko6pxy0wswn/lod-plywa-v2.mp4",
     "title": "LÓD PŁYWA, A KAMIEŃ TONIE?! #Shorts",
@@ -626,10 +630,6 @@
     "publish_at": "2027-01-01T17:00:00+01:00"
   },
   {
-    "id": "usun-odc44-stary",
-    "delete_youtube_id": "RZxbipoUoaw"
-  },
-  {
     "id": "odc68-linijka-palce",
     "url_mp4": "https://muse.ai/files/1447043028499402/4601395326842579/ccwpujj3tk262p71msnvy77z/linijka-palce.mp4",
     "url_miniatura": "https://muse.ai/files/1447043028499402/2278689146185397/khjmxosbkciizf2llz2iblca/miniatura.png",
@@ -1023,5 +1023,64 @@
       "ale jazda"
     ],
     "publish_at": "2027-01-03T18:00:00+01:00"
+  },
+  {
+    "id": "seria50-20270104-fd3",
+    "url_mp4": "https://muse.ai/files/1447043028499402/1029152806473734/xfgjp3bpemwqqm0r6nrj58lp/frytka-ukrywa-sekret-w-pudelku.mp4",
+    "url_miniatura": "https://muse.ai/files/1447043028499402/1062774603544381/svbvio83t73ggs5tt0rctbey/miniatura-fd3.png",
+    "title": "FRYTKA UKRYWA SEKRET W PUDEŁKU?! 🍟 #Shorts",
+    "description": "ALE JAZDA! Frania ukrywa coś w swoim pudełku, a ze środka słychać pukanie! Pola i Borys otwierają je razem na trzy i znajdują zdjęcie Karola przy drzwiach lodówki… ale obok niego widać cień wielkiej postaci! Frania pomaga Karolowi, czy go śledzi? Pisz A albo B w komentarzu! Ciąg dalszy w następnym odcinku FOOD DRAMA na ALE JAZDA!\n\n#fooddrama #animacja #shorts #frytki #burger #pizza #ketchup #alejazda",
+    "tags": [
+      "food drama",
+      "zdrada w lodówce",
+      "frytka frania",
+      "sekret w pudełku",
+      "burger borys",
+      "pizza pola",
+      "ketchup karol",
+      "animacja",
+      "shorts",
+      "polska animacja",
+      "ale jazda"
+    ],
+    "publish_at": "2027-01-04T09:00:00+01:00"
+  },
+  {
+    "id": "seria50-20270104-ah3",
+    "url_mp4": "https://muse.ai/files/1447043028499402/1164701013006467/j29dblk6t9dv9y8beb6ft6xg/wyspa-z-ciastek-znika.mp4",
+    "url_miniatura": "https://muse.ai/files/1447043028499402/1546483784324692/0397h9f8r2lshf2rhi390cqg/miniatura-ah3.png",
+    "title": "WYSPA Z CIASTEK ZNIKA?! 🍪 #Shorts",
+    "description": "ALE JAZDA! Wyspa z ciastek właśnie znika pod mlekiem?! Kapitan Kubek ogłasza ewakuację, łyżeczki budują most z paluszków, a mleko rośnie coraz wyżej! Nagle wielka fala niesie całą załogę prosto na talerz! Uratują wyspę, czy zjedzą ją na deser? Pisz A albo B w komentarzu! Nowa animowana historia codziennie na ALE JAZDA!\n\n#animacja #kubek #lyzeczki #ciastka #shorts #bajka #alejazda #kapitankubek",
+    "tags": [
+      "kapitan kubek",
+      "wyspa z ciastek",
+      "łyżeczki",
+      "animowana historia",
+      "bajka",
+      "animacja",
+      "shorts",
+      "polska animacja",
+      "ale jazda"
+    ],
+    "publish_at": "2027-01-04T11:00:00+01:00"
+  },
+  {
+    "id": "seria50-20270104-ah4",
+    "url_mp4": "https://muse.ai/files/1447043028499402/1524757256247707/ecquz2035uedr7a7wwa23elm/burza-w-szklance-wody.mp4",
+    "url_miniatura": "https://muse.ai/files/1447043028499402/1555753339484872/h8bu0d3hk0ykuroxcuo8ovrg/miniatura-ah4.png",
+    "title": "BURZA W SZKLANCE WODY?! ⛈️ #Shorts",
+    "description": "ALE JAZDA! W szklance wody szaleje prawdziwa burza?! Kapitan Kubek wpływa prosto w wielki wir, bąbelki strzelają jak błyskawice, a cały hałas robi musująca tabletka! Ale wir wciąga kapitana coraz głębiej w dół… Wypłynie sam, czy uratują go łyżeczki? Pisz A albo B w komentarzu! Nowa animowana historia codziennie na ALE JAZDA!\n\n#animacja #kubek #lyzeczki #burza #shorts #bajka #alejazda #kapitankubek",
+    "tags": [
+      "kapitan kubek",
+      "burza w szklance wody",
+      "łyżeczki",
+      "animowana historia",
+      "bajka",
+      "animacja",
+      "shorts",
+      "polska animacja",
+      "ale jazda"
+    ],
+    "publish_at": "2027-01-04T16:00:00+01:00"
   }
 ]
